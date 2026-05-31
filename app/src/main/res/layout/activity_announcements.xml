@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#DCE8F8"
+    android:padding="24dp"
+    android:paddingTop="48dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_marginBottom="24dp">
+        <TextView android:id="@+id/tvBack" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="← "
+            android:textSize="20sp" android:textColor="#2563EB"
+            android:clickable="true" android:focusable="true"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Announcements" android:textSize="22sp"
+            android:textStyle="bold" android:textColor="#1A1A2E"/>
+    </LinearLayout>
+
+    <!-- Item 1 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@drawable/card_background"
+        android:padding="16dp" android:layout_marginBottom="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🛡️  AICS Financial Assistance"
+            android:textSize="15sp" android:textStyle="bold" android:textColor="#1A1A2E"
+            android:layout_marginBottom="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Distribution on June 5, 2025 at Municipal Hall, 8:00 AM. Bring valid ID and barangay certificate."
+            android:textSize="13sp" android:textColor="#6B7280" android:layout_marginBottom="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="REF: 33854341 · Municipal Hall"
+            android:textSize="11sp" android:textColor="#9CA3AF"/>
+    </LinearLayout>
+
+    <!-- Item 2 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@drawable/card_background"
+        android:padding="16dp" android:layout_marginBottom="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="👴  Senior Citizens Social Pension"
+            android:textSize="15sp" android:textStyle="bold" android:textColor="#1A1A2E"
+            android:layout_marginBottom="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Pension release for Q2 2025 on June 10. Senior citizens must present their OSCA ID."
+            android:textSize="13sp" android:textColor="#6B7280" android:layout_marginBottom="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="REF: 1234678 · Municipal Hall"
+            android:textSize="11sp" android:textColor="#9CA3AF"/>
+    </LinearLayout>
+
+    <!-- Item 3 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@drawable/card_background"
+        android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🎓  Balik Eskwela Educational Assistance"
+            android:textSize="15sp" android:textStyle="bold" android:textColor="#1A1A2E"
+            android:layout_marginBottom="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Applications open until June 15. For students from low-income households. Submit school enrollment form."
+            android:textSize="13sp" android:textColor="#6B7280" android:layout_marginBottom="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="LGU Balayan, Batangas"
+            android:textSize="11sp" android:textColor="#9CA3AF"/>
+    </LinearLayout>
+
+</LinearLayout>

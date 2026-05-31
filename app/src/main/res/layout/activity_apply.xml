@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#DCE8F8">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:paddingTop="48dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+            <TextView android:id="@+id/tvBack" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="← "
+                android:textSize="20sp" android:textColor="#2563EB"
+                android:clickable="true" android:focusable="true"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Apply for Aid" android:textSize="22sp"
+                android:textStyle="bold" android:textColor="#1A1A2E"/>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Submit your application for government assistance programs available in Balayan, Batangas."
+            android:textSize="13sp" android:textColor="#6B7280" android:layout_marginBottom="24dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Assistance Program" android:textSize="13sp" android:textStyle="bold"
+            android:textColor="#374151" android:layout_marginBottom="6dp"/>
+        <EditText android:id="@+id/etProgram" android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="e.g. 4Ps, AICS, Senior Pension, Balik Eskwela"
+            android:textSize="14sp" android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:inputType="text" android:background="@drawable/input_background"
+            android:layout_marginBottom="14dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Reason for Application" android:textSize="13sp" android:textStyle="bold"
+            android:textColor="#374151" android:layout_marginBottom="6dp"/>
+        <EditText android:id="@+id/etReason" android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:hint="Briefly explain why you are applying..."
+            android:textSize="14sp" android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:inputType="textMultiLine" android:gravity="top"
+            android:background="@drawable/input_background"
+            android:layout_marginBottom="14dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Documents Submitted" android:textSize="13sp" android:textStyle="bold"
+            android:textColor="#374151" android:layout_marginBottom="6dp"/>
+        <EditText android:id="@+id/etDocuments" android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="e.g. Valid ID, Barangay Certificate"
+            android:textSize="14sp" android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:inputType="text" android:background="@drawable/input_background"
+            android:layout_marginBottom="24dp"/>
+
+        <Button android:id="@+id/btSubmit"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:text="Submit Application" android:textSize="15sp" android:textStyle="bold"
+            android:textColor="#FFFFFF" android:background="@drawable/btn_primary"
+            android:stateListAnimator="@null"/>
+
+    </LinearLayout>
+</ScrollView>

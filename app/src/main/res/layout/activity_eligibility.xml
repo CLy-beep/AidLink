@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#DCE8F8">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:paddingTop="48dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+            <TextView android:id="@+id/tvBack" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="← "
+                android:textSize="20sp" android:textColor="#2563EB"
+                android:clickable="true" android:focusable="true"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Eligibility Checker" android:textSize="22sp"
+                android:textStyle="bold" android:textColor="#1A1A2E"/>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Which aid are you interested in? Select all that apply to you."
+            android:textSize="13sp" android:textColor="#6B7280"
+            android:layout_marginBottom="24dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_background"
+            android:padding="16dp" android:layout_marginBottom="16dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="YOUR PROFILE" android:textSize="11sp" android:textStyle="bold"
+                android:textColor="#6B7280" android:layout_marginBottom="12dp"/>
+
+            <CheckBox android:id="@+id/cbLowIncome" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Low-income Family"
+                android:textSize="14sp" android:textColor="#1A1A2E"
+                android:layout_marginBottom="8dp"/>
+
+            <CheckBox android:id="@+id/cbSenior" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Senior Citizen (60+)"
+                android:textSize="14sp" android:textColor="#1A1A2E"
+                android:layout_marginBottom="8dp"/>
+
+            <CheckBox android:id="@+id/cbPWD" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Person with Disability (PWD)"
+                android:textSize="14sp" android:textColor="#1A1A2E"
+                android:layout_marginBottom="8dp"/>
+
+            <CheckBox android:id="@+id/cbUnemployed" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Unemployed"
+                android:textSize="14sp" android:textColor="#1A1A2E"
+                android:layout_marginBottom="8dp"/>
+
+            <CheckBox android:id="@+id/cbMinorChild" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Has child aged 18 and below"
+                android:textSize="14sp" android:textColor="#1A1A2E"/>
+
+        </LinearLayout>
+
+        <Button android:id="@+id/btCheck"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:text="Check Eligibility" android:textSize="15sp" android:textStyle="bold"
+            android:textColor="#FFFFFF" android:background="@drawable/btn_primary"
+            android:stateListAnimator="@null" android:layout_marginBottom="16dp"/>
+
+        <TextView android:id="@+id/tvResult"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/card_background" android:padding="16dp"
+            android:textSize="14sp" android:textColor="#1A1A2E"
+            android:lineSpacingExtra="4dp"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+</ScrollView>
